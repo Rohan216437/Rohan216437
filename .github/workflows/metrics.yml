@@ -1,0 +1,55 @@
+name: Profile metrics
+
+on:
+  schedule:
+    - cron: "0 0 * * *"   # every day at 05:30 IST
+  workflow_dispatch:       # lets you run it manually from the Actions tab
+  push:
+    branches: [main, master]
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      # GitHub stats card
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.stats.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: header, activity, community, repositories
+          config_timezone: Asia/Calcutta
+
+      # Top languages
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.languages.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: ""
+          plugin_languages: yes
+          plugin_languages_details: percentage
+          plugin_languages_limit: 8
+          config_timezone: Asia/Calcutta
+
+      # Trophies (achievements)
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.trophies.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: ""
+          plugin_achievements: yes
+          plugin_achievements_display: compact
+          plugin_achievements_threshold: C
+          config_timezone: Asia/Calcutta
+
+      # Contribution graph
+      - uses: lowlighter/metrics@latest
+        with:
+          filename: metrics.contributions.svg
+          token: ${{ secrets.METRICS_TOKEN }}
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          config_timezone: Asia/Calcutta
