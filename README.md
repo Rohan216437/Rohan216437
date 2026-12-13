@@ -1,50 +1,85 @@
 <h1 align="center">Hi 👋, I'm Rohan Gupta</h1>
-<h3 align="center">Self-motivated programmer, learning and acquiring good grip in coding on consistent basis and trying to improve skills in programming. I am passionate about coding and keen interest in software development. I possess excellent problem-solving skill and I am also a great learner.</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=rohan216437&label=Profile%20views&color=0e75b6&style=flat" alt="rohan216437" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=rohan216437" alt="rohan216437" /></a> </p>
-
-- I’m currently learning **ReactJS and NextJS to upgrade my skills**
-
-- 📫 How to reach me **rohangupta0729@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/rohan-gupta-webdev" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="rohan-gupta-webdev" height="30" width="40" /></a>
-<a href="https://stackoverflow.com/users/19219507" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/stack-overflow.svg" alt="19219507" height="30" width="40" /></a>
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-
-<table>
-<tr>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" width="40"/></td>
-<td><img src="https://www.chartjs.org/media/logo-title.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" width="40"/></td>
-<td><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40"/></td>
-</tr>
-
-<tr>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" width="40"/></td>
-<td><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" width="40"/></td>
-<td><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40"/></td>
-<td><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40"/></td>
-</tr>
-</table>
-
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=rohan216437&show_icons=true&locale=en&layout=compact" alt="rohan216437" /></p>
 
 <p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=rohan216437&show_icons=true&theme=tokyonight" />
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Full-Stack+Web+Developer;Learning+React+%26+Next.js+%F0%9F%9A%80;Problem+Solver+%7C+Lifelong+Learner;Open+to+collaborate!" alt="Typing SVG" />
+  </a>
 </p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=rohan216437&" alt="rohan216437" /></p>
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rohan216437&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
+  <a href="https://github.com/rohan216437?tab=followers"><img src="https://img.shields.io/github/followers/rohan216437?label=Followers&style=flat&color=0e75b6&logo=github" alt="Followers" /></a>
+</p>
+
+<p align="center">
+  Self-motivated programmer who codes consistently to sharpen my skills. Passionate about software development,
+  strong at problem-solving, and always learning something new.
+</p>
+
+---
+
+### 🙋‍♂️ About Me
+
+- 🔭 Currently learning **React.js and Next.js** to upgrade my skills
+- 🌱 Building projects to get a strong grip on full-stack development
+- 🤝 Open to collaborating on web development projects
+- 📫 Reach me at **[rohangupta0729@gmail.com](mailto:rohangupta0729@gmail.com)**
+
+### 🌐 Connect with me
+
+<p align="left">
+  <a href="https://linkedin.com/in/rohan-gupta-webdev" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://stackoverflow.com/users/19219507" target="_blank"><img src="https://img.shields.io/badge/Stack%20Overflow-F58025?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="mailto:rohangupta0729@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
+
+### 🛠️ Languages and Tools
+
+<p align="left">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap,nodejs,cs,dotnet,py,mysql,git,postman&perline=8" alt="Skills" />
+  </a>
+</p>
+<p align="left">
+  <img src="https://img.shields.io/badge/Chart.js-FF6384?style=for-the-badge&logo=chartdotjs&logoColor=white" alt="Chart.js" />
+</p>
+
+---
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img src="/metrics.stats.svg" alt="GitHub stats" />
+</p>
+
+<p align="center">
+  <img src="/metrics.languages.svg" alt="Top languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=rohan216437&theme=tokyonight&hide_border=true" alt="GitHub streak" />
+</p>
+
+<details>
+  <summary><b>🏆 Click to see my GitHub trophies</b></summary>
+  <br/>
+  <p align="center">
+    <img src="/metrics.trophies.svg" alt="Trophies" />
+  </p>
+</details>
+
+<details>
+  <summary><b>📈 Click to see my contribution graph</b></summary>
+  <br/>
+  <p align="center">
+    <img src="/metrics.contributions.svg" alt="Contribution graph" />
+  </p>
+</details>
+
+---
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0e75b6&height=100&section=footer" alt="footer" />
+</p>
+
+<p align="center"><i>⭐ Thanks for visiting! Feel free to check out my repositories.</i></p>
